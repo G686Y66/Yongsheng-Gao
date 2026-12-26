@@ -1,0 +1,146 @@
+{
+  "active_training": {
+    "p": {
+      "norm_col": 511,
+      "norm_factor": 1.7379090746783097,
+      "stdp_a": 912.69,
+      "stdp_tc": 1215,
+      "leakage_tc": 0.00000192566055194488,
+      "vth": 1.0242077351265613,
+      "lr": 0.4011106448170302,
+      "step": 1,
+      "ratio": 8.079151747016036,
+      "shift": 51.52,
+      "delta_tc": 1000000,
+      "delta_time": 10,
+      "data_min": 12,
+      "data_max": 79
+    },
+    "init": [
+      95,
+      110,
+      216,
+      220
+    ],
+    "profile": [
+      7,
+      -1,
+      -94,
+      91,
+      -0.01895,
+      0.14392
+    ],
+    "aux": [
+      -70,
+      -30,
+      0.01598,
+      0.19477
+    ],
+    "knots": [
+      9,
+      9,
+      35,
+      62,
+      8,
+      33,
+      37,
+      21,
+      32,
+      32,
+      -3
+    ],
+    "normal_repeats": 4,
+    "fault4_repeats": 2,
+    "miss_extra": 8,
+    "false_alarm_extra": 1,
+    "warm_steps": 62,
+    "scale_ratio": 1.13485
+  },
+  "choice": {
+    "family": "refine",
+    "training_recipe": [
+      0.42375,
+      0.76912,
+      0,
+      2,
+      62,
+      68,
+      84,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      8
+    ],
+    "parameters": [
+      0.9709,
+      0.025,
+      0.08,
+      0.45,
+      20,
+      2,
+      0.4,
+      0.62,
+      54
+    ],
+    "extra_epochs": 0,
+    "calibration_rounds": 1,
+    "threshold_multiplier": 0.93,
+    "stdp_epochs": 160
+  },
+  "offsets": [
+    0,
+    -7,
+    -11,
+    -11,
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -6,
+    -6,
+    -3,
+    1,
+    0,
+    0,
+    -3,
+    -1,
+    0,
+    0,
+    -28,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1
+  ],
+  "calibration": {
+    "base": 7,
+    "bias": [
+      -5,
+      9
+    ],
+    "gain": [
+      0.9838,
+      1.07328
+    ],
+    "contrast": 0.03021,
+    "address": [
+      10,
+      -1,
+      2
+    ],
+    "finish_epochs": 7
+  },
+  "factor": 0.89,
+  "multiplier": 1.03
+}

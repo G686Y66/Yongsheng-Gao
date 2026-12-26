@@ -1,0 +1,14 @@
+{
+  "seven_group_mean_pct": [
+    95.07142857142857,
+    65.88154374447815,
+    62.72943722943724
+  ],
+  "unique_pct": [
+    94.75,
+    64.06012632925561,
+    60.6969696969697
+  ],
+  "weights_sha256": "fe43e214681e907835a8a547455571cc9c085785ce226650dfe7e1a66cf93771",
+  "all_test_predictions_and_decision_steps_match_baseline": true
+}
